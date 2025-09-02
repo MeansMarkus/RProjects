@@ -1,0 +1,30 @@
+---
+title: "Testing for lab 1"
+author: "Markus Means"
+date: "2025-08-25"
+output:
+  html_document:
+    toc: yes
+    toc_float: yes
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+# Tasks
+
+These are the tasks for the first lab
+
+
+
+$$RSS = \sum_{i=1}^{n}r_i^2$$
+
+## Task 1
+
+```{r}
+ddt <- read.csv("DDT.csv")
+head(ddt)
+
+```
+
